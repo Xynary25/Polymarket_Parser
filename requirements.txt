@@ -1,0 +1,13 @@
+httpx==0.27.2
+python-telegram-bot==21.4
+fake-useragent==1.5.1
+Pillow==10.3.0
+tenacity==9.0.0
+pydantic==2.8.2
+python-dateutil==2.9.0.post0
+python-dotenv==1.0.1
+tk==0.1.0
+pywin32==306; platform_system == "Windows"
+pyinstaller==6.6.0
+APScheduler==3.10.4
+sqlalchemy==2.0.29
