@@ -75,7 +75,7 @@
   "SERVICE_DESCRIPTION": "Отслеживает пампы на Polymarket и отправляет уведомления в Telegram",
   "SERVICE_DISPLAY_NAME": "Polymarket Pump Tracker",
   "SERVICE_NAME": "PolymarketPumpTracker",
-  "TELEGRAM_BOT_TOKEN": "6378080493:AAF8-KhPv1gTPNmUkH3cFjEAFhjxVpFeRDg",
-  "TELEGRAM_CHAT_ID": "603698465",
+  "TELEGRAM_BOT_TOKEN": "==",
+  "TELEGRAM_CHAT_ID": "==",
   "TIMEFRAMES": {
     "1m": 
